@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Lilita One', cursive, sans-serif;
+    background-color: #000;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+#ui-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#score-display {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    font-size: 40px;
+    color: #fff;
+    text-shadow: 0 4px 0 #000, 0 -2px 0 #000, 2px 0 0 #000, -2px 0 0 #000, 0 8px 12px rgba(0,0,0,0.5);
+    z-index: 10;
+    letter-spacing: 2px;
+}
+
+.hidden {
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transform: scale(0.95);
+}
+
+#start-screen, #game-over-screen {
+    pointer-events: auto;
+    background: linear-gradient(135deg, rgba(20, 20, 30, 0.85), rgba(40, 40, 60, 0.95));
+    padding: 50px 70px;
+    border-radius: 24px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6), inset 0 2px 0 rgba(255,255,255,0.2);
+    border: 4px solid #444;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    backdrop-filter: blur(10px);
+    transition: opacity 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    opacity: 1;
+    transform: scale(1);
+}
+
+h1 {
+    margin: 0;
+    font-size: 64px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #FFD700;
+    text-shadow: 0 6px 0 #D2691E, 0 12px 20px rgba(0,0,0,0.6);
+    line-height: 1.1;
+}
+
+h2 {
+    margin: 0;
+    font-size: 32px;
+    color: #eee;
+    text-shadow: 0 3px 0 #000;
+}
+
+button {
+    padding: 18px 40px;
+    font-size: 28px;
+    font-family: inherit;
+    background: linear-gradient(to bottom, #4CAF50, #2E7D32);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #1B5E20, 0 12px 20px rgba(0,0,0,0.4);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 0 rgba(0,0,0,0.4);
+    transition: all 0.1s ease;
+}
+
+button:hover {
+    background: linear-gradient(to bottom, #66BB6A, #388E3C);
+    transform: translateY(2px);
+    box-shadow: 0 4px 0 #1B5E20, 0 8px 15px rgba(0,0,0,0.4);
+}
+
+button:active {
+    transform: translateY(6px);
+    box-shadow: 0 0 0 #1B5E20, 0 4px 8px rgba(0,0,0,0.4);
+}
